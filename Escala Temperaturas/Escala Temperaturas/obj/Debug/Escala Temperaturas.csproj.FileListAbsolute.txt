@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\bin\Debug\Escala Temperaturas.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\bin\Debug\Escala Temperaturas.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\bin\Debug\Escala Temperaturas.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\obj\Debug\Escala Temperaturas.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\obj\Debug\Escala Temperaturas.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\obj\Debug\Escala Temperaturas.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\obj\Debug\Escala Temperaturas.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Escala Temperaturas\Escala Temperaturas\obj\Debug\Escala Temperaturas.exe.config

@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\bin\Debug\Proyecto_prueba.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\bin\Debug\Proyecto_prueba.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\bin\Debug\Proyecto_prueba.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\obj\Debug\Proyecto_prueba.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\obj\Debug\Proyecto_prueba.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\obj\Debug\Proyecto_prueba.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\obj\Debug\Proyecto_prueba.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Proyecto_prueba\Proyecto_prueba\obj\Debug\Proyecto_prueba.exe.config

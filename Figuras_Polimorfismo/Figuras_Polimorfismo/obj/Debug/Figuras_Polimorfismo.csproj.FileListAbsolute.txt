@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\bin\Debug\Figuras_Polimorfismo.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\bin\Debug\Figuras_Polimorfismo.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\bin\Debug\Figuras_Polimorfismo.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\obj\Debug\Figuras_Polimorfismo.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\obj\Debug\Figuras_Polimorfismo.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\obj\Debug\Figuras_Polimorfismo.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\obj\Debug\Figuras_Polimorfismo.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\Figuras_Polimorfismo\Figuras_Polimorfismo\obj\Debug\Figuras_Polimorfismo.exe.config

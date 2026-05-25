@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\bin\Debug\IndiceDeMasaCorporal.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\bin\Debug\IndiceDeMasaCorporal.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\bin\Debug\IndiceDeMasaCorporal.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\obj\Debug\IndiceDeMasaCorporal.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\obj\Debug\IndiceDeMasaCorporal.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\obj\Debug\IndiceDeMasaCorporal.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\obj\Debug\IndiceDeMasaCorporal.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Indice de Masa Corporal\IndiceDeMasaCorporal\IndiceDeMasaCorporal\obj\Debug\IndiceDeMasaCorporal.exe.config

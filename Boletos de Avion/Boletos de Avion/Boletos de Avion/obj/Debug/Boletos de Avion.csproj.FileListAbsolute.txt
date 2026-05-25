@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\bin\Debug\Boletos de Avion.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\bin\Debug\Boletos de Avion.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\bin\Debug\Boletos de Avion.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\obj\Debug\Boletos de Avion.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\obj\Debug\Boletos de Avion.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\obj\Debug\Boletos de Avion.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\obj\Debug\Boletos de Avion.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Boletos de Avion\Boletos de Avion\Boletos de Avion\obj\Debug\Boletos de Avion.exe.config

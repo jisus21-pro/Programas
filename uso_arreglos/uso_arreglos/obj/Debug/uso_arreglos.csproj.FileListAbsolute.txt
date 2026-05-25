@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\bin\Debug\uso_arreglos.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\bin\Debug\uso_arreglos.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\bin\Debug\uso_arreglos.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\obj\Debug\uso_arreglos.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\obj\Debug\uso_arreglos.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\obj\Debug\uso_arreglos.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\obj\Debug\uso_arreglos.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Arreglos\uso_arreglos\uso_arreglos\obj\Debug\uso_arreglos.exe.config

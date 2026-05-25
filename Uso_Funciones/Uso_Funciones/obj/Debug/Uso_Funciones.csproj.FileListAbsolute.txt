@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\bin\Debug\Uso_Funciones.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\bin\Debug\Uso_Funciones.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\bin\Debug\Uso_Funciones.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\obj\Debug\Uso_Funciones.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\obj\Debug\Uso_Funciones.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\obj\Debug\Uso_Funciones.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\obj\Debug\Uso_Funciones.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\Uso_Funciones\Uso_Funciones\obj\Debug\Uso_Funciones.exe.config

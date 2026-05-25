@@ -1,0 +1,8 @@
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\obj\Debug\ClasesGenericas.csproj.AssemblyReference.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\obj\Debug\ClasesGenericas.csproj.CoreCompileInputs.cache
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\bin\Debug\ClasesGenericas.exe.config
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\bin\Debug\ClasesGenericas.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\bin\Debug\ClasesGenericas.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\obj\Debug\ClasesGenericas.exe
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\obj\Debug\ClasesGenericas.pdb
+C:\Users\jesus\Downloads\cmama\Segundo Semestre\Funciones\POO\Polimorfismo\ClasesGenericas\ClasesGenericas\obj\Debug\ClasesGenericas.exe.config
